@@ -4,7 +4,7 @@
 - [3D Visual Grounding](#3D-Visual-Grounding)
 
 
-## Updated on 2026.11.15
+## Updated on 2026.11.22
 
 ## Monocular 3d Object Detection
 
@@ -44,6 +44,7 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-11-19**|**DACA: Dual-Anchor Collaborative Agent for Zero-Shot 3D Visual Grounding**|Jiaming Liu et.al|[paper](https://arxiv.org/abs/2611.25722)|[code](https://github.com/liujia99/DACA)|-|
 |**2026-11-8**|**MoT3DVG: A Benchmark for Outdoor 3D Visual Grounding with Motion-Aware Descriptions and Temporal Cues**|Shijia Zhao et.al|[paper](https://arxiv.org/abs/2611.11334)|-|<details><summary>detail</summary>NeurIPS 2026 Evaluations and Datasets</details>|
 |**2026-10-31**|**QVR3D: Query-Guided Visual Reasoning for Training-Free 3D Grounding**|Jung-Hao Kao et.al|[paper](https://arxiv.org/abs/2611.01084)|[code](https://github.com/jwliao1209/QVR3D.)|<details><summary>detail</summary>Journal ref:WACV 2027</details>|
 |**2026-10-26**|**ClusterSplat: Semantic Cluster Selection for 3D Visual Grounding in Gaussian Splatting**|Jaesung Lee et.al|[paper](https://arxiv.org/abs/2610.36462)|[code](https://jaesung8.github.io/clustersplat/)|<details><summary>detail</summary>NeurIPS 2026 as a Spotlight paper</details>|
@@ -63,5 +64,4 @@
 |**2026-7-22**|**MR-Compare: A Mixed-Reality Framework for Spatially Grounded Visual Comparison of 3D Gaussian Splatting and Mesh Reconstructions with the Physical Environment**|Changrui Zhu et.al|[paper](https://arxiv.org/abs/2607.20325)|[code](https://github.com/changruizhu96/MR-Compare.)|-|
 |**2026-7-14**|**VersaQ-3D: Architecture Support for Visual Geometry Grounded Transformers via Versatile Quantization**|Yipu Zhang et.al|[paper](https://arxiv.org/abs/2601.20317)|-|-|
 |**2026-7-7**|**OpenGround: Planning-based Online Perception for Open-World 3D Visual Grounding**|Wenyuan Huang et.al|[paper](https://arxiv.org/abs/2512.23020)|[code](https://why-102.github.io/openground.io/.)|<details><summary>detail</summary>ECCV2026</details>|
-|**2026-7-1**|**PanoGrounder: Bridging 2D and 3D with Panoramic Scene Representations for VLM-based 3D Visual Grounding**|Seongmin Jung et.al|[paper](https://arxiv.org/abs/2512.20907)|-|<details><summary>detail</summary>ECCV 2026</details>|
 
