@@ -4,13 +4,13 @@
 - [3D Visual Grounding](#3D-Visual-Grounding)
 
 
-## Updated on 2026.11.22
+## Updated on 2026.11.29
 
 ## Monocular 3d Object Detection
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
-|**2026-11-8**|**Rethinking Geometric Depth in Monocular 3D Object Detection: A Projection-Consistent Reformulation**|Zhihao Zhang et.al|[paper](https://arxiv.org/abs/2611.11607)|[code](https://github.com/alanzhangcs/MonoPCA.)|<details><summary>detail</summary>NeurIPS 2026</details>|
+|**2026-11-23**|**Rethinking Geometric Depth in Monocular 3D Object Detection: A Projection-Consistent Reformulation**|Zhihao Zhang et.al|[paper](https://arxiv.org/abs/2611.11607)|[code](https://github.com/alanzhangcs/MonoPCA.)|<details><summary>detail</summary>NeurIPS 2026</details>|
 |**2026-11-4**|**MonoLaDN: Language-Guided DeNoising for Monocular 3D Object Detection**|Kiet Dang Vu et.al|[paper](https://arxiv.org/abs/2611.06282)|-|<details><summary>detail</summary>ACCV 2026</details>|
 |**2026-10-17**|**MonoPRIO: Adaptive Prior Conditioning for Unified Monocular 3D Object Detection**|Leon Davies et.al|[paper](https://arxiv.org/abs/2605.14781)|[code](https://github.com/leon-davies/MonoPRIO.)|<details><summary>detail</summary>Journal ref:Pattern Recognition 2026</details>|
 |**2026-10-13**|**MonoMIP: Multi-Height Inverse Perspective Mapping for Monocular 3D Object Detection**|Emir Ulurak et.al|[paper](https://arxiv.org/abs/2610.19071)|-|<details><summary>detail</summary>ACCV 2026</details>|
@@ -44,11 +44,12 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-11-24**|**PruneGround: Plug-and-play Spatial Pruning for 3D Visual Grounding**|Duc Cao Dinh et.al|[paper](https://arxiv.org/abs/2606.31148)|[code](https://github.com/leduckhai/PruneGround)|<details><summary>detail</summary>EMNLP 2026 (Oral)</details>|
+|**2026-11-23**|**Think, Act, Build: An Agentic Framework with Vision Language Models for Zero-Shot 3D Visual Grounding**|Haibo Wang et.al|[paper](https://arxiv.org/abs/2604.00528)|-|-|
+|**2026-11-21**|**MoT3DVG: A Benchmark for Outdoor 3D Visual Grounding with Motion-Aware Descriptions and Temporal Cues**|Shijia Zhao et.al|[paper](https://arxiv.org/abs/2611.11334)|-|<details><summary>detail</summary>NeurIPS 2026 Evaluations and Datasets</details>|
 |**2026-11-19**|**DACA: Dual-Anchor Collaborative Agent for Zero-Shot 3D Visual Grounding**|Jiaming Liu et.al|[paper](https://arxiv.org/abs/2611.25722)|[code](https://github.com/liujia99/DACA)|-|
-|**2026-11-8**|**MoT3DVG: A Benchmark for Outdoor 3D Visual Grounding with Motion-Aware Descriptions and Temporal Cues**|Shijia Zhao et.al|[paper](https://arxiv.org/abs/2611.11334)|-|<details><summary>detail</summary>NeurIPS 2026 Evaluations and Datasets</details>|
 |**2026-10-31**|**QVR3D: Query-Guided Visual Reasoning for Training-Free 3D Grounding**|Jung-Hao Kao et.al|[paper](https://arxiv.org/abs/2611.01084)|[code](https://github.com/jwliao1209/QVR3D.)|<details><summary>detail</summary>Journal ref:WACV 2027</details>|
 |**2026-10-26**|**ClusterSplat: Semantic Cluster Selection for 3D Visual Grounding in Gaussian Splatting**|Jaesung Lee et.al|[paper](https://arxiv.org/abs/2610.36462)|[code](https://jaesung8.github.io/clustersplat/)|<details><summary>detail</summary>NeurIPS 2026 as a Spotlight paper</details>|
-|**2026-10-16**|**PruneGround: Plug-and-play Spatial Pruning for 3D Visual Grounding**|Duc Cao Dinh et.al|[paper](https://arxiv.org/abs/2606.31148)|[code](https://github.com/leduckhai/PruneGround)|<details><summary>detail</summary>EMNLP 2026 (Oral)</details>|
 |**2026-10-6**|**M3SunAgent: Monocular 3D Spatial Understanding Agent for Metric Depth Estimation and 3D Visual Grounding**|Jinsong Zhang et.al|[paper](https://arxiv.org/abs/2610.07982)|-|-|
 |**2026-10-5**|**Look-Before-Move: Narrative-Grounded World Visual Attention in Dynamic 3D Story Worlds**|Jiaming Bian et.al|[paper](https://arxiv.org/abs/2606.26964)|-|<details><summary>detail</summary>NeurIPS 2026 (Main Track</details>|
 |**2026-10-2**|**Scaling 3D Visual Grounding in Abdominal CT**|Sam Church et.al|[paper](https://arxiv.org/abs/2610.04095)|-|-|
@@ -63,5 +64,4 @@
 |**2026-8-1**|**GuideGround: VLM-guided Semantic Understanding and Viewpoint-aware Reasoning for 3D Visual Grounding**|Yiwen Wang et.al|[paper](https://arxiv.org/abs/2608.00518)|-|-|
 |**2026-7-22**|**MR-Compare: A Mixed-Reality Framework for Spatially Grounded Visual Comparison of 3D Gaussian Splatting and Mesh Reconstructions with the Physical Environment**|Changrui Zhu et.al|[paper](https://arxiv.org/abs/2607.20325)|[code](https://github.com/changruizhu96/MR-Compare.)|-|
 |**2026-7-14**|**VersaQ-3D: Architecture Support for Visual Geometry Grounded Transformers via Versatile Quantization**|Yipu Zhang et.al|[paper](https://arxiv.org/abs/2601.20317)|-|-|
-|**2026-7-7**|**OpenGround: Planning-based Online Perception for Open-World 3D Visual Grounding**|Wenyuan Huang et.al|[paper](https://arxiv.org/abs/2512.23020)|[code](https://why-102.github.io/openground.io/.)|<details><summary>detail</summary>ECCV2026</details>|
 
