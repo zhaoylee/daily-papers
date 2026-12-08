@@ -4,7 +4,7 @@
 - [3D Visual Grounding](#3D-Visual-Grounding)
 
 
-## Updated on 2026.12.01
+## Updated on 2026.12.08
 
 ## Monocular 3d Object Detection
 
@@ -44,6 +44,8 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-1**|**Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call**|Yatharth Agarwal et.al|[paper](https://arxiv.org/abs/2612.02382)|[code](https://github.com/yathAg/set-valued-3dvg.)|-|
+|**2026-12-1**|**OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding**|Jaeyoon Lee et.al|[paper](https://arxiv.org/abs/2612.01380)|[code](https://cau-vilab.github.io/OnQue/)|<details><summary>detail</summary>Includes supplementary material</details>|
 |**2026-11-24**|**PruneGround: Plug-and-play Spatial Pruning for 3D Visual Grounding**|Duc Cao Dinh et.al|[paper](https://arxiv.org/abs/2606.31148)|[code](https://github.com/leduckhai/PruneGround)|<details><summary>detail</summary>EMNLP 2026 (Oral)</details>|
 |**2026-11-23**|**Think, Act, Build: An Agentic Framework with Vision Language Models for Zero-Shot 3D Visual Grounding**|Haibo Wang et.al|[paper](https://arxiv.org/abs/2604.00528)|-|-|
 |**2026-11-21**|**MoT3DVG: A Benchmark for Outdoor 3D Visual Grounding with Motion-Aware Descriptions and Temporal Cues**|Shijia Zhao et.al|[paper](https://arxiv.org/abs/2611.11334)|-|<details><summary>detail</summary>NeurIPS 2026 Evaluations and Datasets</details>|
@@ -53,6 +55,7 @@
 |**2026-10-6**|**M3SunAgent: Monocular 3D Spatial Understanding Agent for Metric Depth Estimation and 3D Visual Grounding**|Jinsong Zhang et.al|[paper](https://arxiv.org/abs/2610.07982)|-|-|
 |**2026-10-5**|**Look-Before-Move: Narrative-Grounded World Visual Attention in Dynamic 3D Story Worlds**|Jiaming Bian et.al|[paper](https://arxiv.org/abs/2606.26964)|-|<details><summary>detail</summary>NeurIPS 2026 (Main Track</details>|
 |**2026-10-2**|**Scaling 3D Visual Grounding in Abdominal CT**|Sam Church et.al|[paper](https://arxiv.org/abs/2610.04095)|-|-|
+|**2026-9-30**|**EgoRecall: 3D Visual Grounding from Streaming Egocentric Observations**|Hou In Ivan Tam et.al|[paper](https://arxiv.org/abs/2612.08017)|[code](https://3dlg-hcvc.github.io/EgoRecall/)|-|
 |**2026-9-4**|**Where to Look Matters: Learning Influential Views for VLM-based 3D Visual Grounding**|Tsung-Chih Chiang et.al|[paper](https://arxiv.org/abs/2609.04741)|[code](https://ivsground.github.io/)|<details><summary>detail</summary>ECCV 2026</details>|
 |**2026-8-31**|**SeqAlign3DVG: A Sequence-Aligned Benchmark and Voxel Reasoning Framework for 3D Visual Grounding**|Yi Zhang et.al|[paper](https://arxiv.org/abs/2608.30451)|-|<details><summary>detail</summary>Accepted by ACM Multimedia 2026 (MM '26)</details>|
 |**2026-8-28**|**Inter-3D VQA: A Roadside Multimodal Benchmark for 3D Spatiotemporally Grounded Visual Question Answering**|Shaozu Ding et.al|[paper](https://arxiv.org/abs/2608.28762)|[code](https://github.com/ASU-Suo-Lab/Inter-3D-VQA)|<details><summary>detail</summary>EMNLP 2026 main conference</details>|
@@ -61,7 +64,4 @@
 |**2026-8-5**|**CoordRefer: Coordinate-Aware 3D Visual Grounding from Multiview Images**|Haijie Li et.al|[paper](https://arxiv.org/abs/2608.05569)|-|-|
 |**2026-8-5**|**Talk2Sensors: 3D Visual Grounding in Autonomous Driving via Sensor-Adaptive Physical Cue Matching**|Runwei Guan et.al|[paper](https://arxiv.org/abs/2608.04568)|-|-|
 |**2026-8-4**|**TDVR: Joint Text Disambiguation and Viewpoint Reasoning for Zero-Shot 3D Visual Grounding**|Qingxi Du et.al|[paper](https://arxiv.org/abs/2608.03763)|-|-|
-|**2026-8-1**|**GuideGround: VLM-guided Semantic Understanding and Viewpoint-aware Reasoning for 3D Visual Grounding**|Yiwen Wang et.al|[paper](https://arxiv.org/abs/2608.00518)|-|-|
-|**2026-7-22**|**MR-Compare: A Mixed-Reality Framework for Spatially Grounded Visual Comparison of 3D Gaussian Splatting and Mesh Reconstructions with the Physical Environment**|Changrui Zhu et.al|[paper](https://arxiv.org/abs/2607.20325)|[code](https://github.com/changruizhu96/MR-Compare.)|-|
-|**2026-7-14**|**VersaQ-3D: Architecture Support for Visual Geometry Grounded Transformers via Versatile Quantization**|Yipu Zhang et.al|[paper](https://arxiv.org/abs/2601.20317)|-|-|
 
