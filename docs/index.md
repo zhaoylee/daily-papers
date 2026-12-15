@@ -4,7 +4,7 @@
 - [3D Visual Grounding](#3D-Visual-Grounding)
 
 
-## Updated on 2026.12.08
+## Updated on 2026.12.15
 
 ## Monocular 3d Object Detection
 
@@ -44,6 +44,7 @@
 
 |Date|Title|Authors|PDF|Code|Comments|
 |:------|:---------------------|:---|:-|:-|:---|
+|**2026-12-8**|**Multiple Consistent 2D-3D Mappings for Robust Zero-Shot 3D Visual Grounding**|Yufei Yin et.al|[paper](https://arxiv.org/abs/2604.26261)|-|<details><summary>detail</summary>AAAI 2027</details>|
 |**2026-12-1**|**Resolving Set-Valued 3D Visual Grounding in 2D with One Vision-Language Model Call**|Yatharth Agarwal et.al|[paper](https://arxiv.org/abs/2612.02382)|[code](https://github.com/yathAg/set-valued-3dvg.)|-|
 |**2026-12-1**|**OnQue: Spatial Memory with Query-adaptive Agentic Graphs for Streaming 3D Visual Grounding**|Jaeyoon Lee et.al|[paper](https://arxiv.org/abs/2612.01380)|[code](https://cau-vilab.github.io/OnQue/)|<details><summary>detail</summary>Includes supplementary material</details>|
 |**2026-11-24**|**PruneGround: Plug-and-play Spatial Pruning for 3D Visual Grounding**|Duc Cao Dinh et.al|[paper](https://arxiv.org/abs/2606.31148)|[code](https://github.com/leduckhai/PruneGround)|<details><summary>detail</summary>EMNLP 2026 (Oral)</details>|
@@ -63,5 +64,4 @@
 |**2026-8-12**|**UniGround: Universal 3D Visual Grounding via Training-Free Scene Parsing**|Jiaxi Zhang et.al|[paper](https://arxiv.org/abs/2603.08131)|-|-|
 |**2026-8-5**|**CoordRefer: Coordinate-Aware 3D Visual Grounding from Multiview Images**|Haijie Li et.al|[paper](https://arxiv.org/abs/2608.05569)|-|-|
 |**2026-8-5**|**Talk2Sensors: 3D Visual Grounding in Autonomous Driving via Sensor-Adaptive Physical Cue Matching**|Runwei Guan et.al|[paper](https://arxiv.org/abs/2608.04568)|-|-|
-|**2026-8-4**|**TDVR: Joint Text Disambiguation and Viewpoint Reasoning for Zero-Shot 3D Visual Grounding**|Qingxi Du et.al|[paper](https://arxiv.org/abs/2608.03763)|-|-|
 
