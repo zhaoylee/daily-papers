@@ -4,7 +4,7 @@
 - [3D Visual Grounding](#3D-Visual-Grounding)
 
 
-## Updated on 2026.12.15
+## Updated on 2026.12.22
 
 ## Monocular 3d Object Detection
 
